@@ -1,0 +1,181 @@
+:root {
+  color-scheme: light dark;
+  --background: #FAFAF8;
+  --text: #1A1A1A;
+  --secondary: #6E6E69;
+  --accent: #D0431A;
+  --on-accent: #FFFFFF;
+  --pressed: rgb(0 0 0 / 8%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0E0E10;
+    --text: #F2F2F0;
+    --secondary: #94948F;
+    --accent: #FF7A4D;
+    --on-accent: #1A0A04;
+    --pressed: rgb(255 255 255 / 14%);
+  }
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: var(--background);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  max-width: 480px;
+  height: 100dvh;
+  margin: 0 auto;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  color: var(--text);
+  font-family: -apple-system, system-ui, Roboto, sans-serif;
+  touch-action: manipulation;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  touch-action: manipulation;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+#install {
+  margin: 12px 28px 0;
+  color: var(--secondary);
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+#history {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+#history::-webkit-scrollbar,
+#scroll::-webkit-scrollbar {
+  display: none;
+}
+
+#history button {
+  flex: none;
+  min-height: 48px;
+  padding: 8px 28px;
+  color: var(--secondary);
+  font-size: 18px;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+/* Pega las cuentas abajo sin romper el desplazamiento. */
+#history button:first-child {
+  margin-top: auto;
+}
+
+#scroll {
+  flex: none;
+  display: flex;
+  align-items: center;
+  height: 88px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+#display {
+  flex: 1 0 auto;
+  padding: 0 28px;
+  font-size: 60px;
+  font-weight: 300;
+  text-align: right;
+  white-space: nowrap;
+}
+
+#preview {
+  flex: none;
+  height: 40px;
+  padding: 0 28px;
+  color: var(--secondary);
+  font-size: 24px;
+  text-align: right;
+}
+
+#display,
+#preview {
+  -webkit-touch-callout: default;
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+#keypad {
+  flex: 1.9 1 0;
+  display: grid;
+  grid-template: repeat(5, minmax(0, 1fr)) / repeat(4, 1fr);
+  gap: 8px;
+  min-height: 0;
+  padding: 16px;
+}
+
+#keypad button {
+  display: grid;
+  place-items: center;
+  border-radius: 28px;
+  font-size: 28px;
+  transition: background-color 0.25s;
+}
+
+#keypad .function {
+  color: var(--secondary);
+  font-size: 22px;
+}
+
+#keypad .operator {
+  color: var(--accent);
+  font-size: 32px;
+}
+
+#keypad .equals {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+#keypad button:active,
+#history button:active {
+  background-color: var(--pressed);
+  transition: none;
+}
+
+#keypad .equals:active {
+  background-color: var(--accent);
+  opacity: 0.75;
+}

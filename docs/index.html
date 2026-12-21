@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Calculadora</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E0E10" media="(prefers-color-scheme: dark)">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Calculadora">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" href="icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <p id="install" hidden>Para instalarla, pulsa Compartir y luego <strong>Añadir a pantalla de inicio</strong>.</p>
+  <div id="history" aria-label="Historial"></div>
+  <div id="scroll"><div id="display">0</div></div>
+  <div id="preview" aria-live="polite"></div>
+  <div id="keypad">
+    <button data-key="clear" class="function" aria-label="Borrar todo">AC</button>
+    <button data-key="(" class="function" aria-label="Paréntesis">( )</button>
+    <button data-key="%" class="function" aria-label="Por ciento">%</button>
+    <button data-key="/" class="operator" aria-label="Dividir">÷</button>
+    <button data-key="7">7</button>
+    <button data-key="8">8</button>
+    <button data-key="9">9</button>
+    <button data-key="*" class="operator" aria-label="Multiplicar">×</button>
+    <button data-key="4">4</button>
+    <button data-key="5">5</button>
+    <button data-key="6">6</button>
+    <button data-key="-" class="operator" aria-label="Restar">−</button>
+    <button data-key="1">1</button>
+    <button data-key="2">2</button>
+    <button data-key="3">3</button>
+    <button data-key="+" class="operator" aria-label="Sumar">+</button>
+    <button data-key="0">0</button>
+    <button data-key="." aria-label="Coma decimal">,</button>
+    <button data-key="backspace" aria-label="Borrar"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5H20A1.5 1.5 0 0 1 21.5 6.5V17.5A1.5 1.5 0 0 1 20 19H8L2.5 12ZM11 9L17 15M17 9L11 15"/></svg></button>
+    <button data-key="=" class="operator equals" aria-label="Igual">=</button>
+  </div>
+</body>
+</html>

@@ -1,6 +1,9 @@
 # Calculadora
 
-Calculadora minimalista para Android. Es una app nativa: sin HTML, sin permisos y sin conexión.
+Calculadora minimalista para el móvil. Funciona sin conexión y no pide permisos.
+
+- **Android:** app nativa, en `app/`.
+- **iPhone:** app web que se instala en la pantalla de inicio, en `docs/`.
 
 - Muestra el resultado mientras escribes.
 - Paréntesis, porcentajes (`200 + 10% = 220`) y decimales exactos (`0,1 + 0,2 = 0,3`).
@@ -12,13 +15,23 @@ Calculadora minimalista para Android. Es una app nativa: sin HTML, sin permisos 
 | --- | --- |
 | Mantener pulsado `AC` | Borra también el historial |
 | Mantener pulsado borrar | Borra toda la cuenta |
-| Mantener pulsada la cuenta | Copia el resultado |
+| Mantener pulsada la cuenta | Android: copia el resultado. iPhone: selecciona el texto para copiarlo |
 
-## Instalar
+## Instalar en iPhone
+
+1. Abre https://marcanike.github.io/Calculadora/ en Safari.
+2. Pulsa Compartir y luego **Añadir a pantalla de inicio**.
+
+Se publica con GitHub Pages desde la carpeta `docs/` de `main` (Settings → Pages). Al cambiar algo en
+`docs/`, sube también la versión de `CACHE` en `docs/sw.js` para que los móviles reciban la actualización.
+
+Pruebas: `node --test tests/*.mjs`
+
+## Instalar en Android
 
 Requiere Android 8 o posterior. Abre `calculadora.apk` en el móvil y acepta instalar apps de origen desconocido.
 
-## Compilar
+## Compilar para Android
 
 En Ubuntu o Debian:
 
