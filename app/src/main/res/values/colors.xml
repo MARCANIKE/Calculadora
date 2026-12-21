@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FAFAF8</color>
+    <color name="text">#1A1A1A</color>
+    <color name="text_secondary">#6E6E69</color>
+    <color name="accent">#D0431A</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="ripple">#1F000000</color>
+    <bool name="light">true</bool>
+    <color name="icon_background">#D0431A</color>
+</resources>

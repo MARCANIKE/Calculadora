@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculadora</string>
+    <string name="error">No se puede calcular</string>
+    <string name="copied">Copiado</string>
+    <string name="history_cleared">Historial borrado</string>
+    <string name="key_clear">Borrar todo</string>
+    <string name="key_parentheses">Paréntesis</string>
+    <string name="key_percent">Por ciento</string>
+    <string name="key_divide">Dividir</string>
+    <string name="key_multiply">Multiplicar</string>
+    <string name="key_subtract">Restar</string>
+    <string name="key_add">Sumar</string>
+    <string name="key_point">Coma decimal</string>
+    <string name="key_backspace">Borrar</string>
+    <string name="key_equals">Igual</string>
+</resources>
